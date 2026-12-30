@@ -1,0 +1,30 @@
+Count method: nonblank physical source lines after stripping C block comments, C // comments, and SQL -- comments.
+Excluded: docs, build scripts, seed/sample data, generated duplicate test schema, binaries.
+This is a simple reproducible nonblank-source count, not a certified cloc report.
+
+include/balance.h | 8
+include/db.h | 16
+include/input.h | 6
+include/lots.h | 16
+include/orders.h | 12
+include/ui.h | 7
+sql/schema.sql | 41
+sql/verify.sql | 17
+src/balance.c | 82
+src/db.c | 91
+src/input.c | 18
+src/lots.c | 70
+src/main.c | 2
+src/orders.c | 104
+src/structures.c | 65
+src/ui.c | 159
+tests/test_balance.c | 9
+tests/test_common.h | 6
+tests/test_connection.c | 16
+tests/test_integration.c | 89
+tests/test_lots.c | 20
+tests/test_orders.c | 14
+
+Counted source lines: 868
+Gap to original 500,000 line target: 499132
+No padding; confirm the required line count with your instructor.

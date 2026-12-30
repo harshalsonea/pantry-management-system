@@ -1,0 +1,14 @@
+T01 | Receive validation and heap earliest lot | PASS
+T02 | Lot excluded starting expiry day | PASS
+T07 | Empty batch and number rejected | PASS
+T08 | Noninteger quantity rejected | PASS
+T09 | Lower quantity limit | PASS
+T10 | Upper quantity and heap capacity | PASS
+T11 | Outside permitted quantity | PASS
+T13 | Tie resolves by lower lot ID | PASS
+T03 | Plan 12 using earliest 8 + next 4 | PASS
+T04 | Insufficient cancels preview | PASS
+T14 | Expired lots cannot form preview | PASS
+T05 | Completed issue and expiry quantities reconcile | PASS
+T06 | Detect mismatch in running totals | PASS
+EXTRA | Collection deadline inclusive; expiry exclusive | PASS
